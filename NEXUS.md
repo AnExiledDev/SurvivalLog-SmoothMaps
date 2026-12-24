@@ -1,5 +1,5 @@
 Name: Smooth Maps
-Summary: Stops the explore map and the contact map from lagging when a mod keeps time running on them, like Time Control can. The game then draws the whole world at full rate behind the map. Smooth Maps keeps a still picture there, so the map gets more of your graphics card, which helps most on laptops. Nothing goes into your save, so you can remove it any time.
+Summary: Stops the explore map and the contact map from lagging when a mod keeps time running on them, like Time Control can. The game then draws the whole world at full rate behind the map. Smooth Maps keeps a still picture there, so the map gets more of your graphics card, which helps most on laptops. Nothing goes into your save. Remove it any time.
 
 Description (BBCode):
 [center][img]https://sldb.core-directive.com/media/save/1-save-safe.png[/img][/center]
