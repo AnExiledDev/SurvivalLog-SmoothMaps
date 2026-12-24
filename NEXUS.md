@@ -1,5 +1,5 @@
 Name: Smooth Maps
-Summary: Stops the explore map and the contact map from lagging. The game draws the world behind most screens at a lower rate, but behind the maps it keeps the full rate. Smooth Maps makes the game use the lower rate behind the maps too, so the map gets more of your graphics card. It helps most on laptops. Nothing goes into your save, so you can remove it any time.
+Summary: Stops the explore map and the contact map from lagging. The game draws the world behind most screens at a lower rate, but not behind the maps. Smooth Maps makes the game use the lower rate behind the maps too, so the map gets more of your graphics card, which helps most on laptops. Nothing goes into your save, so you can remove it any time.
 
 Description (BBCode):
 [center][img]https://sldb.core-directive.com/media/save/1-save-safe.png[/img][/center]
@@ -19,7 +19,7 @@ Smooth Maps adds nothing to your save and does not edit game files. You can remo
 
 [size=5]Requirements[/size]
 [list]
-[*]Survival Log 1.1.20719. A game update can break it until the mod is updated.[/*]
+[*]Survival Log 1.2.24806. A game update can break it until the mod is updated.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]. Install it first.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.19.0 or newer. Smooth Maps does not load without it. The Toolkit is what makes a setting you change on the Mod Manager's Mods screen apply right away, without a restart.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.[/*]
@@ -64,7 +64,7 @@ Smooth Maps 不会往存档里添加任何内容，也不会修改游戏文件�
 
 [size=5]前置要求[/size]
 [list]
-[*]Survival Log 1.1.20719。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
+[*]Survival Log 1.2.24806。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]，请先安装。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.19.0 或更新版本。没有它本模组不会加载。有了 Exiled's Toolkit，在 Mod Manager 的「模组」界面修改的设置会立即生效，无需重启。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里它的「模组」界面修改每项设置，并看到每项的说明，不用打开配置文件。[/*]

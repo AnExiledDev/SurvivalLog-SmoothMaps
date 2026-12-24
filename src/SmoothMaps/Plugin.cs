@@ -1,6 +1,8 @@
 using BepInEx;
 using BepInEx.Unity.IL2CPP;
 using ExiledToolkit;
+using ExiledToolkit.Game;
+using HarmonyLib;
 using SmoothMaps.Adapters;
 
 namespace SmoothMaps;
@@ -10,9 +12,9 @@ namespace SmoothMaps;
 public sealed class Plugin : BasePlugin
 {
     private const string Guid = "com.dev.survivallog.smoothmaps";
-    private const string Version = "0.1.2";
+    private const string Version = "0.1.3";
 
-    /// <summary>Exiled's Toolkit: applies the setting as soon as it changes.</summary>
+    /// <summary>Exiled's Toolkit: applies the setting as soon as it changes, and places the hook.</summary>
     private const string ToolkitGuid = "com.dev.survivallog.exiledtoolkit";
     private const string ToolkitVersion = ">=0.19.0";
 
@@ -28,7 +30,15 @@ public sealed class Plugin : BasePlugin
             if (MapTicker.IsEnabled != isOn) Log.LogInfo($"FreezeWorldBehindMaps = {isOn}");
             MapTicker.IsEnabled = isOn;
         });
-        AddComponent<MapTicker>();
+        MapTicker.Use(AddComponent<MapTicker>());
+        MapOpenHook.Apply(new PatchKit(new Harmony(Guid), WriteHookLine));
         Log.LogInfo($"Smooth Maps {Version} started (FreezeWorldBehindMaps = {isFreezing.Value})");
+    }
+
+    // A hook that could not go in is an error, so the Mod Manager shows the mod may need an update.
+    private void WriteHookLine(string message)
+    {
+        if (HookFailure.Is(message)) Log.LogError(message);
+        else Log.LogInfo(message);
     }
 }

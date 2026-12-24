@@ -14,7 +14,7 @@ Smooth Maps adds nothing to your save and does not edit game files. You can remo
 
 ## Requirements
 
-- Survival Log 1.1.20719. Built for this version. A game update can break it until the mod is updated.
+- Survival Log 1.2.24806. Built for this version. A game update can break it until the mod is updated.
 - The [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12), the BepInEx 6 (IL2CPP) build for the game.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.19.0 or newer. Smooth Maps does not load without it. The Toolkit is what makes a setting you change on the Mod Manager's Mods screen apply right away, without a restart.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.
@@ -39,7 +39,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.smoothmaps.cfg`, created th
 
 Built against BepInEx `6.0.0-be.788`.
 
-Check `BepInEx\LogOutput.log` for `Smooth Maps 0.1.2 started`. Each time you open a map, a `map opened` line follows, and when you close it, a `map closed` line shows the average frames per second, the slowest frame, and how much of the time the world behind the map was drawn at the lower rate (`world frozen`). If that share stays near 0%, the mod is not working on your game version.
+Check `BepInEx\LogOutput.log` for `Smooth Maps 0.1.3 started`. Each time you open a map, a `map opened` line follows, and when you close it, a `map closed` line shows the average frames per second, the slowest frame, and how much of the time the world behind the map was drawn at the lower rate (`world frozen`). If that share stays near 0%, the mod is not working on your game version.
 
 ## Feedback and bug reports
 

@@ -8,18 +8,21 @@ using UnityEngine;
 
 namespace SmoothMaps.Adapters;
 
-/// <summary>Each frame, while a map screen is open, makes the game treat it like its other panels.</summary>
+/// <summary>
+/// While a map screen is open, makes the game treat it like its other panels. It sleeps (disabled, so Unity never calls
+/// it) until <see cref="MapOpenHook"/> wakes it as a map opens, and puts itself back to sleep once the map is closed.
+/// While awake it runs every frame for two reasons. The frame timings in the log need every frame, and no event gives
+/// them. And the game bumps its UI queue version with plain field writes from several places (opening and closing any
+/// screen), with no single method to hook, so a frame that is already running checks the version instead.
+/// </summary>
 public sealed class MapTicker : MonoBehaviour
 {
-    private const int MaxLoggedFailures = 3;
-
     internal static bool IsEnabled = true;
     internal static Action<string> Log = _ => { };
     private static Il2CppSystem.Type? _mapScreen;
-    private int _seenVersion = int.MinValue;
-    private bool _isMapOpen;
+    private static MapTicker? _instance;
+    private readonly MapWatch _watch = new();
     private MapVisit? _visit;
-    private int _failures;
     private bool _isHolding;
 
     public MapTicker(IntPtr pointer) : base(pointer)
@@ -27,6 +30,19 @@ public sealed class MapTicker : MonoBehaviour
     }
 
     private static Il2CppSystem.Type MapScreen => _mapScreen ??= Il2CppType.Of<WebUI_ExploreMap>();
+
+    /// <summary>Keeps the ticker and puts it to sleep until a map opens.</summary>
+    internal static void Use(MapTicker ticker)
+    {
+        _instance = ticker;
+        ticker.enabled = false;
+    }
+
+    /// <summary>A map just opened: runs the ticker from the next frame on.</summary>
+    internal static void Wake()
+    {
+        if (_instance is { } ticker && ticker._watch.Wake()) ticker.enabled = true;
+    }
 
     private void Update()
     {
@@ -36,22 +52,19 @@ public sealed class MapTicker : MonoBehaviour
         }
         catch (Exception e)
         {
-            if (++_failures <= MaxLoggedFailures) Log($"map check failed: {e.GetType().Name}: {e.Message}");
-            if (_failures >= MaxLoggedFailures) enabled = false;
+            if (_watch.Fail()) Log($"map check failed: {e.GetType().Name}: {e.Message}");
         }
+
+        if (!_watch.ShouldRun) enabled = false;
     }
 
     private void Tick()
     {
         var version = UIViewLayer.ShowQueueVersion;
 
-        if (version != _seenVersion)
-        {
-            _seenVersion = version;
-            NoteMapOpen(IsMapOpen());
-        }
+        if (_watch.HasQueueChanged(version)) NoteMapOpen(IsMapOpen());
 
-        if (!_isMapOpen) return;
+        if (!_watch.IsMapOpen) return;
 
         if (FreezeHold.ShouldRelease(IsEnabled, _isHolding))
         {
@@ -60,7 +73,7 @@ public sealed class MapTicker : MonoBehaviour
             Log("FreezeWorldBehindMaps turned off: the world behind the map is drawn at full rate again");
         }
 
-        if (FreezeHold.ShouldHold(IsEnabled, _isMapOpen, ContainerTabHotKey.s_cachedAnyPanelOpen, ContainerTabHotKey.s_cachedQueueVersion, version))
+        if (FreezeHold.ShouldHold(IsEnabled, _watch.IsMapOpen, ContainerTabHotKey.s_cachedAnyPanelOpen, ContainerTabHotKey.s_cachedQueueVersion, version))
         {
             ContainerTabHotKey.s_cachedQueueVersion = version;
             ContainerTabHotKey.s_cachedAnyPanelOpen = true;
@@ -72,9 +85,8 @@ public sealed class MapTicker : MonoBehaviour
 
     private void NoteMapOpen(bool isOpen)
     {
-        if (isOpen == _isMapOpen) return;
+        if (!_watch.Note(isOpen)) return;
 
-        _isMapOpen = isOpen;
         _isHolding = false;
         if (isOpen)
         {

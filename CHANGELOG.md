@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3
+
+- Made for Survival Log 1.2.24806.
+- Smooth Maps now only does its work while a map is open. With no map open it does nothing at all.
+
 ## 0.1.2
 
 - Changing FreezeWorldBehindMaps on the Mod Manager's Mods screen now takes effect right away, even with a map open.
