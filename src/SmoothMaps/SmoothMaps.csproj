@@ -30,7 +30,7 @@
   <!-- What the Mod Manager's Mods screen shows about this mod. -->
   <ItemGroup>
     <AssemblyMetadata Include="ModManager.Name" Value="Smooth Maps&#10;地图流畅" />
-    <AssemblyMetadata Include="ModManager.Description" Value="Keeps the explore map and the contact map smooth by drawing the world behind them at a lower rate, like the game already does behind its other screens.&#10;让探索地图和联络地图保持流畅：地图背后的世界以较低频率绘制，和游戏其他界面一样。" />
+    <AssemblyMetadata Include="ModManager.Description" Value="Keeps the explore map and the contact map smooth when another mod keeps time running on them. The world behind the map stays a still picture.&#10;其他模组让时间在地图界面继续走时，让探索地图和联络地图保持流畅。地图背后的世界保持为静止画面。" />
     <AssemblyMetadata Include="ModManager.Author" Value="AnExiledDev" />
     <AssemblyMetadata Include="ModManager.Category" Value="Performance" />
     <AssemblyMetadata Include="ModManager.GameVersion" Value="1.2.24806" />
@@ -39,4 +39,7 @@
     <AssemblyMetadata Include="ModManager.Changelog" Value="https://github.com/AnExiledDev/SurvivalLog-SmoothMaps/blob/main/CHANGELOG.md" />
   </ItemGroup>
 
+  <ItemGroup>
+    <EmbeddedResource Include="translations\*.json" LogicalName="SmoothMaps.translations.%(Filename)%(Extension)" />
+  </ItemGroup>
 </Project>

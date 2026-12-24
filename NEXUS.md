@@ -1,18 +1,22 @@
 Name: Smooth Maps
-Summary: Stops the explore map and the contact map from lagging. The game draws the world behind most screens at a lower rate, but not behind the maps. Smooth Maps makes the game use the lower rate behind the maps too, so the map gets more of your graphics card, which helps most on laptops. Nothing goes into your save, so you can remove it any time.
+Summary: Stops the explore map and the contact map from lagging when a mod keeps time running on them, like Time Control can. The game then draws the whole world at full rate behind the map. Smooth Maps keeps a still picture there, so the map gets more of your graphics card, which helps most on laptops. Nothing goes into your save, so you can remove it any time.
 
 Description (BBCode):
 [center][img]https://sldb.core-directive.com/media/save/1-save-safe.png[/img][/center]
 
-When you open the bag, the stove or most other screens, Survival Log draws the world behind them at a lower rate, since you can't see it anyway. It doesn't do that for the explore map or the contact map, so the whole world keeps drawing at full rate behind them and the map only gets what's left of your graphics card. That's why the maps can stutter while the rest of the game runs fine. Smooth Maps makes the game draw the world at the lower rate behind the maps too.
+Survival Log stops time when you open a map, and shows a still picture of the world behind it. A mod that keeps time running on the map brings the whole world back, drawn at full rate behind a map that covers it. [url=https://www.nexusmods.com/survivallog/mods/47]Time Control[/url] does this when its PauseInOtherMenus setting is off. The map then only gets what's left of your graphics card, so it can stutter while the rest of the game runs fine. Smooth Maps keeps the still picture there while time runs, as the game does behind the bag, the stove and most other screens.
+
+If time stops when you open a map, the game already does this and you don't need this mod.
 
 [size=5]Main features[/size]
 [list]
-[*][b]Smooth maps[/b]: while the explore map or the contact map is open, the world behind it is drawn at a lower rate, the same as behind the game's other screens.[/*]
-[*][b]Back to normal when it closes[/b]: the world is drawn at full rate again as soon as the map closes.[/*]
+[*][b]Smooth maps[/b]: while the explore map or the contact map is open, the world behind it stays a still picture, even when time is running.[/*]
+[*][b]Back to normal when it closes[/b]: the world moves again as soon as the map closes.[/*]
 [*][b]Map timings in the log[/b]: each time a map closes, the log gets one line with how smooth it was.[/*]
 [/list]
 Smooth Maps adds nothing to your save and does not edit game files. You can remove it at any time.
+
+On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's Language setting.
 
 [center][img]https://sldb.core-directive.com/img/mods-banner.jpg[/img]
 [size=4][url=https://www.nexusmods.com/survivallog/mods/73]Get Mod Manager[/url] to set up all your mods in game  |  [url=https://sldb.core-directive.com/en/]Open the Survival Log wiki[/url] for items, recipes and maps[/size][/center]
@@ -50,15 +54,19 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-SmoothMap
 [line]
 [size=5]简体中文[/size]
 
-打开背包、灶台等大多数界面时，Survival Log 会降低背后世界的绘制频率，反正你也看不到。探索地图和联络地图却没有这样处理，地图背后的整个世界仍在全速绘制，地图只能用显卡剩下的那点余力。所以游戏其他部分都很流畅，地图却会卡顿。Smooth Maps 让游戏在地图背后也以较低频率绘制世界。
+打开地图时，Survival Log 会暂停时间，地图背后的世界只显示一张静止画面。如果有模组让时间在地图界面继续走，整个世界就会在地图背后全速绘制，尽管你根本看不到。[url=https://www.nexusmods.com/survivallog/mods/47]Time Control[/url] 的 PauseInOtherMenus 设置关闭时就是这样。地图只能用显卡剩下的那点余力，所以游戏其他部分都很流畅，地图却会卡顿。Smooth Maps 会在时间继续走的时候保留这张静止画面，和游戏在背包、灶台等大多数界面背后的做法一样。
+
+如果你打开地图时时间会暂停，游戏本身已经这样做了，不需要这个模组。
 
 [size=5]主要功能[/size]
 [list]
-[*][b]地图流畅[/b]：打开探索地图或联络地图时，背后的世界以较低频率绘制，和游戏其他界面一样。[/*]
-[*][b]关闭即恢复[/b]：地图一关闭，世界就恢复全速绘制。[/*]
+[*][b]地图流畅[/b]：打开探索地图或联络地图时，即使时间在走，背后的世界也保持为静止画面。[/*]
+[*][b]关闭即恢复[/b]：地图一关闭，世界就恢复正常。[/*]
 [*][b]日志记录地图帧数[/b]：每次关闭地图，日志里会写一行，记录这次打开地图时有多流畅。[/*]
 [/list]
 Smooth Maps 不会往存档里添加任何内容，也不会修改游戏文件，随时可以移除。
+
+在 Mod Manager 的「模组」界面，设置支持英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译，需要 Exiled's Toolkit 0.47.0 或更高版本。游戏没有法语翻译包，想用法语请在 Toolkit 的「Language」设置中选择。
 
 [url=https://www.nexusmods.com/survivallog/mods/73]获取 Mod Manager[/url]，在游戏里设置所有模组。[url=https://sldb.core-directive.com/zh/]打开 Survival Log 维基[/url]，物品、配方、地图一查就有。
 

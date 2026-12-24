@@ -17,7 +17,7 @@ internal static class MapOpenHook
     {
         _hooks = hooks;
         hooks.Patch(typeof(MapOpenHook), typeof(WebUI_ExploreMap), "OnBindView", postfix: nameof(Postfix),
-            consequence: "the world behind the maps is drawn at full rate");
+            consequence: "the world behind the maps is drawn at full rate while time runs");
     }
 
     private static void Postfix()

@@ -9,7 +9,8 @@ using UnityEngine;
 namespace SmoothMaps.Adapters;
 
 /// <summary>
-/// While a map screen is open, makes the game treat it like its other panels. It sleeps (disabled, so Unity never calls
+/// While a map screen is open, makes the game treat it like its other panels, so the world behind it stays a still
+/// picture when time runs. It sleeps (disabled, so Unity never calls
 /// it) until <see cref="MapOpenHook"/> wakes it as a map opens, and puts itself back to sleep once the map is closed.
 /// While awake it runs every frame for two reasons. The frame timings in the log need every frame, and no event gives
 /// them. And the game bumps its UI queue version with plain field writes from several places (opening and closing any

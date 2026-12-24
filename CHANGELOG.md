@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.4
+
+- The settings are now in Korean, Japanese, Russian and French too. These are machine translations. They need Exiled's Toolkit 0.47.0 or later.
+- The setting's description now says when the mod helps: when another mod keeps time running while a map is open.
+
 ## 0.1.3
 
 - Made for Survival Log 1.2.24806.

@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "language": "ko-KR",
+  "name": "한국어",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "SmoothMaps.about.Name": {
+      "en": "Smooth Maps",
+      "zh": "地图流畅",
+      "text": "Smooth Maps"
+    },
+    "SmoothMaps.about.Description": {
+      "en": "Keeps the explore map and the contact map smooth when another mod keeps time running on them. The world behind the map stays a still picture.",
+      "zh": "其他模组让时间在地图界面继续走时，让探索地图和联络地图保持流畅。地图背后的世界保持为静止画面。",
+      "text": "다른 모드가 지도 화면에서 시간을 계속 흐르게 할 때 탐색 지도와 연락처 지도를 부드럽게 유지합니다. 지도 뒤의 월드는 정지 화면으로 유지됩니다."
+    },
+    "SmoothMaps.config.Maps.FreezeWorldBehindMaps": {
+      "en": "When true, the world behind the explore map and the contact map stays a still picture, even when another mod keeps time running there. The game does the same behind the bag, the stove and most other screens. This keeps the map smooth on a busy graphics card. Set it to false to draw the world at full rate behind the maps while time runs.",
+      "zh": "设为 true 时，即使其他模组让时间在地图界面继续走，探索地图和联络地图背后的世界也保持为静止画面，和游戏在背包、灶台等大多数界面背后的做法一样。这样在显卡负载较高时地图也能保持流畅。设为 false 时，只要时间在走，地图背后的世界就全速绘制。",
+      "text": "true이면 다른 모드가 지도 화면에서 시간을 계속 흐르게 해도 탐색 지도와 연락처 지도 뒤의 월드가 정지 화면으로 유지됩니다. 게임도 가방, 화로 등 대부분의 다른 화면 뒤에서 똑같이 합니다. 그래픽 카드에 부하가 클 때도 지도가 부드럽게 유지됩니다. false로 설정하면 시간이 흐르는 동안 지도 뒤의 월드를 원래 빈도로 그립니다."
+    }
+  }
+}

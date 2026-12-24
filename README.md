@@ -2,15 +2,19 @@
 
 Keeps the explore map and the contact map smooth.
 
-When you open the bag, the stove or most other screens, Survival Log draws the world behind them at a lower rate, because you can't see it anyway. It doesn't do that for the explore map or the contact map, so the whole world keeps drawing at full rate behind them. On a laptop or a busy graphics card that leaves too little for the map itself, and the map stutters. Smooth Maps makes the game draw the world at the lower rate behind the maps too.
+Survival Log stops time when you open a map, and shows a still picture of the world behind it. A mod that keeps time running on the map brings the whole world back, drawn at full rate behind a map that covers it. [Time Control](https://www.nexusmods.com/survivallog/mods/47) does this when its `PauseInOtherMenus` setting is off. On a laptop or a busy graphics card that leaves too little for the map itself, and the map stutters. Smooth Maps keeps the still picture there while time runs, as the game does behind the bag, the stove and most other screens.
+
+If time stops when you open a map, the game already does this and you don't need this mod.
 
 ## Features
 
-- **Smooth maps**: while the explore map or the contact map is open, the world behind it is drawn at a lower rate, the same as behind the game's other screens.
-- **Back to normal when it closes**: the world is drawn at full rate again as soon as the map closes.
+- **Smooth maps**: while the explore map or the contact map is open, the world behind it stays a still picture, even when time is running.
+- **Back to normal when it closes**: the world moves again as soon as the map closes.
 - **Map timings in the log**: each time a map closes, the log gets one line with how smooth it was.
 
 Smooth Maps adds nothing to your save and does not edit game files. You can remove it at any time.
+
+On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
 
 ## Requirements
 
@@ -39,7 +43,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.smoothmaps.cfg`, created th
 
 Built against BepInEx `6.0.0-be.788`.
 
-Check `BepInEx\LogOutput.log` for `Smooth Maps 0.1.3 started`. Each time you open a map, a `map opened` line follows, and when you close it, a `map closed` line shows the average frames per second, the slowest frame, and how much of the time the world behind the map was drawn at the lower rate (`world frozen`). If that share stays near 0%, the mod is not working on your game version.
+Check `BepInEx\LogOutput.log` for `Smooth Maps 0.1.4 started`. Each time you open a map, a `map opened` line follows, and when you close it, a `map closed` line shows the average frames per second, the slowest frame, and how much of the time the world behind the map was a still picture (`world frozen`).
 
 ## Feedback and bug reports
 

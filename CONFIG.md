@@ -6,4 +6,4 @@ Settings live in `BepInEx\config\com.dev.survivallog.smoothmaps.cfg`, created th
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| `FreezeWorldBehindMaps` | `true` | When `true`, the world behind the explore map and the contact map is drawn at a lower rate, the same as behind the bag, the stove and the game's other screens. Set it to `false` to draw the world at full rate behind the maps again. |
+| `FreezeWorldBehindMaps` | `true` | When `true`, the world behind the explore map and the contact map stays a still picture, even when another mod keeps time running there. The game does the same behind the bag, the stove and most other screens. Set it to `false` to draw the world at full rate behind the maps while time runs. |

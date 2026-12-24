@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "language": "ru-RU",
+  "name": "Русский",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "SmoothMaps.about.Name": {
+      "en": "Smooth Maps",
+      "zh": "地图流畅",
+      "text": "Smooth Maps"
+    },
+    "SmoothMaps.about.Description": {
+      "en": "Keeps the explore map and the contact map smooth when another mod keeps time running on them. The world behind the map stays a still picture.",
+      "zh": "其他模组让时间在地图界面继续走时，让探索地图和联络地图保持流畅。地图背后的世界保持为静止画面。",
+      "text": "Карта вылазок и карта контактов работают плавно, даже если другой мод не останавливает на них время. Мир за картой остаётся неподвижной картинкой."
+    },
+    "SmoothMaps.config.Maps.FreezeWorldBehindMaps": {
+      "en": "When true, the world behind the explore map and the contact map stays a still picture, even when another mod keeps time running there. The game does the same behind the bag, the stove and most other screens. This keeps the map smooth on a busy graphics card. Set it to false to draw the world at full rate behind the maps while time runs.",
+      "zh": "设为 true 时，即使其他模组让时间在地图界面继续走，探索地图和联络地图背后的世界也保持为静止画面，和游戏在背包、灶台等大多数界面背后的做法一样。这样在显卡负载较高时地图也能保持流畅。设为 false 时，只要时间在走，地图背后的世界就全速绘制。",
+      "text": "Если true, мир за картой вылазок и картой контактов остаётся неподвижной картинкой, даже если другой мод не останавливает там время. Игра делает так же за сумкой, плитой и большинством других экранов. Так карта остаётся плавной, даже когда видеокарта сильно загружена. Поставьте false, чтобы мир за картами рисовался с полной частотой, пока идёт время."
+    }
+  }
+}
