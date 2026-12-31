@@ -14,7 +14,7 @@ If time stops when you open a map, the game already does this and you don't need
 
 Smooth Maps adds nothing to your save and does not edit game files. You can remove it at any time.
 
-On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
+On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations and need Exiled's Toolkit 0.47.0 or later (0.53.1 for Spanish). The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
 
 ## Requirements
 
@@ -43,7 +43,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.smoothmaps.cfg`, created th
 
 Built against BepInEx `6.0.0-be.788`.
 
-Check `BepInEx\LogOutput.log` for `Smooth Maps 0.1.4 started`. Each time you open a map, a `map opened` line follows, and when you close it, a `map closed` line shows the average frames per second, the slowest frame, and how much of the time the world behind the map was a still picture (`world frozen`).
+Check `BepInEx\LogOutput.log` for `Smooth Maps 0.1.5 started`. Each time you open a map, a `map opened` line follows, and when you close it, a `map closed` line shows the average frames per second, the slowest frame, and how much of the time the world behind the map was a still picture (`world frozen`).
 
 ## Feedback and bug reports
 

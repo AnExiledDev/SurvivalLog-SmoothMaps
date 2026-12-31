@@ -12,7 +12,7 @@ namespace SmoothMaps;
 public sealed class Plugin : BasePlugin
 {
     private const string Guid = "com.dev.survivallog.smoothmaps";
-    private const string Version = "0.1.4";
+    private const string Version = "0.1.5";
 
     /// <summary>Exiled's Toolkit: applies the setting as soon as it changes, and places the hook.</summary>
     private const string ToolkitGuid = "com.dev.survivallog.exiledtoolkit";
